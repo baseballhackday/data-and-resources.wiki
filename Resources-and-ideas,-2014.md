@@ -1,0 +1,72 @@
+# Boston Baseball Hack Day 2014
+## Submit and share your resources and ideas here! This document is publicly editable.
+
+See 2012 version: 
+2013 version: 
+
+Register to attend the event: http://baseballhackday.com/
+Also see inspiration blog at http://baseballhackday.tumblr.com/
+
+In preparation for the second annual Boston Baseball Hack Day 2014 on March 2 2014 at TBD, we’d like to collect as much “raw material” as possible for participants to get an idea for the project. Our goal here is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration.
+
+To avoid re-inventing the wheel, we encourage you to just link to other resources -- e.g., if you’ve already compiled a great list, or written a blog post, or know of another great API list -- please just copy & paste that link right here into this wiki.
+
+That’s it. Go crazy. No need to keep things neat. Thanks!
+
+### APIs/Data source/Feed
+
+* ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs Sponsor and someone will be there for a demonstration and support -- ESPN may open up their API for us for the day. 
+* MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
+* Baseball databank http://www.baseball-databank.org/
+* Retrosheet http://www.retrosfantasysports.caheet.org/
+* MLB.com GameDay data http://gd2.mlb.com/components/game/mlb/
+* Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
+* Wells Oliver http://baseball.wellsoliver.com/
+* Sean Lahman's Baseball Database http://www.seanlahman.com/baseball-archive/statistics/
+* Sean Lahman’s Open Source Sports http://www.seanlahman.com/open-source-sports/
+* P/>0[]
+* Sports Data LLC http://www.sportsdatallc.com/ (doesn’t look free)
+* Gameday API https://github.com/timothyf/gameday_api
+* I'm not local so I won't be at your event, but would love to support it in anyway I can. I am the creator of http://www.fisherbaseball.com, a site that provides some visualizations of baseball stats and pitchfx data. I also am the developer of the Gameday API, a Ruby API for working with the Gameday dataset. I recently updated the code.https://github.com/timothyf/gameday_api Ianyone is interested in using the Gameday API for your event, I would be happy to provide support. Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
+* Yahoo Fantasy Sports API - http://developer.yahoo.com/fantasysports/guide/
+* David Keeney put the Baseball Databank into an online database, where you (anonymously even) can query the database with SQL. Look at: http://baseball.rdbhost.com
+* Excellent source of updated baseball data http://www.baseballheatmaps.com/
+
+### Non sports
+Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building Friday night):
+* Weather - http://www.wunderground.com/weather/api/
+* US Census data - http://www.census.gov/developers/
+* US public health - http://www.healthdata.gov/
+* NYC - https://data.cityofnewyork.us/
+* Music data - https://developer.spotify.com/technologies/web-api/ orhttp://www.last.fm/api
+* Movies data - http://www.deanclatworthy.com/imdb/
+* Programmable Web's API directory - http://www.programmableweb.com/apis
+* Google's API directory - http://www.google.com/publicdata/directory
+* Azure's API directory - https://datamarket.azure.com/browse/data?price=free
+* Boston https://data.cityofboston.gov/
+
+### Resources/How-to’s/Inspirations/Existing tools for ideas, etc..
+
+* Databases for sabermetricians, Part One by Colin Wyers  http://www.hardballtimes.com/main/article/databases-for-sabermetricians-part-one/
+* Fisher Baseball. http://www.fisherbaseball.com
+* How to build a retrosheet database http://www.hardballtimes.com/main/blog_article/building-a-retrosheet-database-the-short-form/
+
+
+Also see our inspiration blog at http://baseballhackday.tumblr.com/
+
+### Tools
+
+* Dot Cloud https://www.dotcloud.com/
+* Heroku https://devcenter.heroku.com/
+* Google https://developers.google.com/cloud/ 
+* Compute Engine: http://goo.gl/APdlg
+* Splunk Developer Overview - http://dev.splunk.com/ Splunk on GitHub - https://github.com/splunk
+* CloudAnt https://cloudant.com/
+* Open Tok: http://www.tokbox.com/opentok/api/documentation/gettingstarted
+* iOS/Android Getting Started apps, as well as Server side SDKs to generate sessions:https://github.com/opentok
+* Nearly Free Speech https://www.nearlyfreespeech.net/
+* Digital Ocean https://www.digitalocean.com/
+* Amazon AWS http://aws.amazon.com/
+* Interesting read from Pennant App creator Steve Varga 
+http://www.creativeapplications.net/openframeworks/pennant-ipad-openframeworks/
+
