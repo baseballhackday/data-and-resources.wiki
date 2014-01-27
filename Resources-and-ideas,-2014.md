@@ -1,8 +1,10 @@
-# Boston Baseball Hack Day 2014
 ## Submit and share your resources and ideas here! This document is publicly editable.
 
-See 2012 version: 
-2013 version: 
+# Boston Baseball Hack Day 2014
+March 2, 2014 [baseballhackday.com](http://baseballhackday.com)
+
+See 2012 version: [Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
+2013 version: [Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
 
 Register to attend the event: http://baseballhackday.com/
 Also see inspiration blog at http://baseballhackday.tumblr.com/
