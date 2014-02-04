@@ -31,11 +31,19 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * Sean Lahman’s Open Source Sports http://www.seanlahman.com/open-source-sports/
 * Erik Berg's xmlstats API https://erikberg.com/api
 * Seat Geek has great API for venues, schedules: http://seatgeek.com/build
-* Gameday API https://github.com/timothyf/gameday_api
-* I'm not local so I won't be at your event, but would love to support it in anyway I can. I am the creator of http://www.fisherbaseball.com, a site that provides some visualizations of baseball stats and pitchfx data. I also am the developer of the Gameday API, a Ruby API for working with the Gameday dataset. I recently updated the code.https://github.com/timothyf/gameday_api Ianyone is interested in using the Gameday API for your event, I would be happy to provide support. Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
+* Ruby Gameday API https://github.com/timothyf/gameday_api
+* I'm not local so I won't be at your event, but would love to support it in anyway I can. I am the creator of http://www.fisherbaseball.com, a site that provides some visualizations of baseball stats and pitchfx data. I also am the developer of the Gameday API, a Ruby API for working with the Gameday dataset. I recently updated the code. https://github.com/timothyf/gameday_api If anyone is interested in using the Gameday API for your event, I would be happy to provide support. Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
 * Yahoo Fantasy Sports API - http://developer.yahoo.com/fantasysports/guide/
 * David Keeney put the Baseball Databank into an online database, where you (anonymously even) can query the database with SQL. Look at: http://baseball.rdbhost.com
 * Excellent source of updated baseball data http://www.baseballheatmaps.com/
+* An exploration salaries and payrolls across MLB teams and players https://github.com/chelm/mlb_viz
+* Processes MLB GameDay XML to produce a boxscore object (Node.js) https://github.com/rockinghorse/gameday-boxscore
+* Retrieves data from MLB's GameDay servers (Node.js) https://github.com/rockinghorse/gameday-fetch
+* Modifies the times listed on the MLB.tv media center to have times in your time zone of choice rather than Eastern Time https://github.com/int3h/MLB.tv-Time-Zones
+* A Ruby library for retrieving current Major League Baseball players, managers, teams, divisions, and leagues. https://github.com/sferik/mlb
+* PHP Gameday API inspired by Timothy Fisher's Ruby API https://github.com/jasonrhodes/GamedayAPI_PHP
+* Python abstraction layer for MLB.com information API https://github.com/wellsoliver/py-mlb
+* Python scripts to pull down MLB Gameday files into a database https://github.com/wellsoliver/py-gameday
 
 ### Non sports
 Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building Friday night):
