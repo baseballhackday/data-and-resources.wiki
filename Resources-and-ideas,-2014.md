@@ -1,15 +1,17 @@
-## Submit and share your resources and ideas here! This document is publicly editable.
+### Submit and share your resources and ideas here! This document is publicly editable.
 
 # Boston Baseball Hack Day 2014
-March 2, 2014 [baseballhackday.com](http://baseballhackday.com)
 
-See 2012 version: [Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
+**March 2, 2014 [baseballhackday.com](http://baseballhackday.com)**
+
+*Register now at [ticketleap](http://boston-baseballhackday.ticketleap.com/2014-boston/)*
+
+See 2012 version of this document: [Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
 2013 version: [Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
 
-Register to attend the event: http://baseballhackday.com/
 Also see inspiration blog at http://baseballhackday.tumblr.com/
 
-In preparation for the second annual Boston Baseball Hack Day 2014 on March 2 2014 at TBD, we’d like to collect as much “raw material” as possible for participants to get an idea for the project. Our goal here is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration.
+In preparation for the third annual Boston Baseball Hack Day 2014 on March 2 2014 at the Boston Globe, we’d like to collect as much “raw material” as possible for participants to get an idea for the project. Our goal here is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration.
 
 To avoid re-inventing the wheel, we encourage you to just link to other resources -- e.g., if you’ve already compiled a great list, or written a blog post, or know of another great API list -- please just copy & paste that link right here into this wiki.
 
