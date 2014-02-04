@@ -19,8 +19,8 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 
 ### APIs/Data source/Feed
 
-* Sports Data API: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. http://developer.sportsdatallc.com/docs/read/MLB_API
-* ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs Sponsor and someone will be there for a demonstration and support -- ESPN may open up their API for us for the day. 
+* Sports Data API: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and supporthttp://developer.sportsdatallc.com/docs/read/MLB_API
+* ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
 * Baseball databank http://www.baseball-databank.org/
 * Retrosheet http://www.retrosfantasysports.caheet.org/
