@@ -29,6 +29,7 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * Wells Oliver http://baseball.wellsoliver.com/
 * Sean Lahman's Baseball Database http://www.seanlahman.com/baseball-archive/statistics/
 * Sean Lahman’s Open Source Sports http://www.seanlahman.com/open-source-sports/
+* Erik Berg's xmlstats API https://erikberg.com/api
 * Seat Geek has great API for venues, schedules: http://seatgeek.com/build
 * Gameday API https://github.com/timothyf/gameday_api
 * I'm not local so I won't be at your event, but would love to support it in anyway I can. I am the creator of http://www.fisherbaseball.com, a site that provides some visualizations of baseball stats and pitchfx data. I also am the developer of the Gameday API, a Ruby API for working with the Gameday dataset. I recently updated the code.https://github.com/timothyf/gameday_api Ianyone is interested in using the Gameday API for your event, I would be happy to provide support. Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
@@ -73,4 +74,3 @@ Also see our inspiration blog at http://baseballhackday.tumblr.com/
 * Amazon AWS http://aws.amazon.com/
 * Interesting read from Pennant App creator Steve Varga 
 http://www.creativeapplications.net/openframeworks/pennant-ipad-openframeworks/
-
