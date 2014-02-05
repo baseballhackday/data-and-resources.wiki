@@ -63,6 +63,7 @@ Other public data resources that you might want to consider for mash-ups/correla
 * Databases for sabermetricians, Part One by Colin Wyers  http://www.hardballtimes.com/main/article/databases-for-sabermetricians-part-one/
 * Fisher Baseball. http://www.fisherbaseball.com
 * How to build a retrosheet database http://www.hardballtimes.com/main/blog_article/building-a-retrosheet-database-the-short-form/
+* [Baseline Cherrypicker](http://benschmidt.org/mvp/) - Ben Schmidt's visualization of cumulative baseball statistics
 
 
 Also see our inspiration blog at http://baseballhackday.tumblr.com/
