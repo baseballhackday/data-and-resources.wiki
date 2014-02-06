@@ -1,8 +1,9 @@
 ### Submit and share your resources and ideas here! This document is publicly editable.
 
-# Boston Baseball Hack Day 2014
+# Boston/Philadelphia Baseball Hack Day 2014
 
-**March 2, 2014 [baseballhackday.com](http://baseballhackday.com)**
+**Boston: March 2, 2014 [baseballhackday.com/boston](http://baseballhackday.com/boston)**
+**Philadelphia: April 9?, 2014 [baseballhackday.com/philly](http://baseballhackday.com/philly)**
 
 *Register now at [ticketleap](http://boston-baseballhackday.ticketleap.com/2014-boston/)*
 
