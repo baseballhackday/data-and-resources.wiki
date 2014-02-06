@@ -19,7 +19,9 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 
 ### APIs/Data source/Feed
 
-* Sports Data API: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and supporthttp://developer.sportsdatallc.com/docs/read/MLB_API
+* **Sports Data API**: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and supporthttp://developer.sportsdatallc.com/docs/read/MLB_API
+* **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events and venues http://platform.seatgeek.com/#venues
+
 * ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
 * Baseball databank http://www.baseball-databank.org/
@@ -30,7 +32,6 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * Sean Lahman's Baseball Database http://www.seanlahman.com/baseball-archive/statistics/
 * Sean Lahman’s Open Source Sports http://www.seanlahman.com/open-source-sports/
 * Erik Berg's xmlstats API https://erikberg.com/api
-* Seat Geek has great API for venues, schedules: http://seatgeek.com/build
 * Ruby Gameday API https://github.com/timothyf/gameday_api
 * I'm not local so I won't be at your event, but would love to support it in anyway I can. I am the creator of http://www.fisherbaseball.com, a site that provides some visualizations of baseball stats and pitchfx data. I also am the developer of the Gameday API, a Ruby API for working with the Gameday dataset. I recently updated the code. https://github.com/timothyf/gameday_api If anyone is interested in using the Gameday API for your event, I would be happy to provide support. Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
 * Yahoo Fantasy Sports API - http://developer.yahoo.com/fantasysports/guide/
