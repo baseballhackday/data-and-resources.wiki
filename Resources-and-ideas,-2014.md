@@ -20,7 +20,7 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 ### APIs/Data source/Feed
 
 * **Sports Data API**: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and supporthttp://developer.sportsdatallc.com/docs/read/MLB_API
-* **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events and venues http://platform.seatgeek.com/#venues
+* **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 
 
 * ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
