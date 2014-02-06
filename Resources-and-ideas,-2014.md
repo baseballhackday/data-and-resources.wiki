@@ -38,6 +38,7 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * Yahoo Fantasy Sports API - http://developer.yahoo.com/fantasysports/guide/
 * David Keeney put the Baseball Databank into an online database, where you (anonymously even) can query the database with SQL. Look at: http://baseball.rdbhost.com
 * Excellent source of updated baseball data http://www.baseballheatmaps.com/
+* RetroSheet data in mysql format (downloadable) http://www.baseballheatmaps.com/retrosheet-database-download/
 * An exploration salaries and payrolls across MLB teams and players https://github.com/chelm/mlb_viz
 * Processes MLB GameDay XML to produce a boxscore object (Node.js) https://github.com/rockinghorse/gameday-boxscore
 * Retrieves data from MLB's GameDay servers (Node.js) https://github.com/rockinghorse/gameday-fetch
