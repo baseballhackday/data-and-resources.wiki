@@ -26,7 +26,7 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
 * Baseball databank http://www.baseball-databank.org/
-* Retrosheet http://www.retrosfantasysports.caheet.org/
+* Retrosheet http://www.retrosheet.org
 * MLB.com GameDay data http://gd2.mlb.com/components/game/mlb/
 * Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
 * Wells Oliver http://baseball.wellsoliver.com/
