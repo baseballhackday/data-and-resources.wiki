@@ -48,6 +48,10 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * Python abstraction layer for MLB.com information API https://github.com/wellsoliver/py-mlb
 * Python scripts to pull down MLB Gameday files into a database https://github.com/wellsoliver/py-gameday
 
+### Design
+
+* Team Colors - http://teamcolors.arc90.com/ - is a reference of HEX values for the brand colors of major league sporting teams. Includes SVG logos. Source on GitHub: https://github.com/arc90/teamcolors
+
 ### Non sports
 Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building Friday night):
 * Weather - http://www.wunderground.com/weather/api/
