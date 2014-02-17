@@ -54,7 +54,7 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 
 ### Non sports
 Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building Friday night):
-* Weather - http://www.wunderground.com/weather/api/
+* Weather - http://www.wunderground.com/weather/api/, https://developer.forecast.io/
 * US Census data - http://www.census.gov/developers/
 * US public health - http://www.healthdata.gov/
 * NYC - https://data.cityofnewyork.us/
