@@ -23,7 +23,8 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * **Sports Data API**: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and support http://developer.sportsdatallc.com/docs/read/MLB_API Baseball Hack Day Portal: http://developer.sportsdatallc.com/baseball **2014 SPONSOR THANK YOU!**
 * **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21  **2014 SPONSOR THANK YOU!**
 
-* ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 
+* ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 2013 Sponsor, Thank you!
+
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
 * Baseball databank http://www.baseball-databank.org/
 * Retrosheet http://www.retrosheet.org
@@ -47,6 +48,7 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * PHP Gameday API inspired by Timothy Fisher's Ruby API https://github.com/jasonrhodes/GamedayAPI_PHP
 * Python abstraction layer for MLB.com information API https://github.com/wellsoliver/py-mlb
 * Python scripts to pull down MLB Gameday files into a database https://github.com/wellsoliver/py-gameday
+* Historical Stats of Japanese Baseball: https://docs.google.com/document/d/1SIOq8Px0Rrj_Cu3rwyGgHh00w8o685PC6m8S5N0uvnk/view?pli=1
 
 ### Design
 
