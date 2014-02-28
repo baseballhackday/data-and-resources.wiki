@@ -3,12 +3,12 @@
 # Boston/Philadelphia Baseball Hack Day 2014
 
 **Boston: March 2, 2014 [baseballhackday.com/boston](http://baseballhackday.com/boston)**
-**Philadelphia: April 9?, 2014 [baseballhackday.com/philly](http://baseballhackday.com/philly)**
+**Philadelphia: April 6, 2014 [baseballhackday.com/philly](http://baseballhackday.com/philly)**
 
-*Register now at [ticketleap](http://boston-baseballhackday.ticketleap.com/2014-boston/)*
+*Register now at [ticketleap for Boston](http://boston-baseballhackday.ticketleap.com/2014-boston/), and  [ticketleap for Philly](http://philly-baseball-hackday.ticketleap.com/2014/)*
 
-See 2012 version of this document: [Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
-2013 version: [Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
+See past versions of this document: [2012 Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
+ [2013 Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
 
 Also see inspiration blog at http://baseballhackday.tumblr.com/
 
@@ -20,8 +20,8 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 
 ### APIs/Data source/Feed
 
-* **Sports Data API**: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and supporthttp://developer.sportsdatallc.com/docs/read/MLB_API
-* **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 
+* **Sports Data API**: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and support http://developer.sportsdatallc.com/docs/read/MLB_API Baseball Hack Day Portal: http://developer.sportsdatallc.com/baseball **2014 SPONSOR THANK YOU!**
+* **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21  **2014 SPONSOR THANK YOU!**
 
 * ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
@@ -34,7 +34,7 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * Sean Lahman’s Open Source Sports http://www.seanlahman.com/open-source-sports/
 * Erik Berg's xmlstats API https://erikberg.com/api
 * Ruby Gameday API https://github.com/timothyf/gameday_api
-* I'm not local so I won't be at your event, but would love to support it in anyway I can. I am the creator of http://www.fisherbaseball.com, a site that provides some visualizations of baseball stats and pitchfx data. I also am the developer of the Gameday API, a Ruby API for working with the Gameday dataset. I recently updated the code. https://github.com/timothyf/gameday_api If anyone is interested in using the Gameday API for your event, I would be happy to provide support. Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
+* From creator of http://www.fisherbaseball.com, stats visualizations and pitchfx data & https://github.com/timothyf/gameday_api "If using the Gameday API for your event, I would be happy to provide support." Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
 * Yahoo Fantasy Sports API - http://developer.yahoo.com/fantasysports/guide/
 * David Keeney put the Baseball Databank into an online database, where you (anonymously even) can query the database with SQL. Look at: http://baseball.rdbhost.com
 * Excellent source of updated baseball data http://www.baseballheatmaps.com/
@@ -51,6 +51,7 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 ### Design
 
 * Team Colors - http://teamcolors.arc90.com/ - is a reference of HEX values for the brand colors of major league sporting teams. Includes SVG logos. Source on GitHub: https://github.com/arc90/teamcolors
+* Team Logos as an icon font http://daigofuji.github.io/bbclub-font/
 
 ### Non sports
 Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building Friday night):
@@ -58,12 +59,16 @@ Other public data resources that you might want to consider for mash-ups/correla
 * US Census data - http://www.census.gov/developers/
 * US public health - http://www.healthdata.gov/
 * NYC - https://data.cityofnewyork.us/
-* Music data - https://developer.spotify.com/technologies/web-api/ orhttp://www.last.fm/api
+* Music data - https://developer.spotify.com/technologies/web-api/ or http://www.last.fm/api
 * Movies data - http://www.deanclatworthy.com/imdb/
 * Programmable Web's API directory - http://www.programmableweb.com/apis
 * Google's API directory - http://www.google.com/publicdata/directory
 * Azure's API directory - https://datamarket.azure.com/browse/data?price=free
+* Open Tok: http://www.tokbox.com/opentok/api/documentation/gettingstarted
 * Boston https://data.cityofboston.gov/
+* parking data free api http://www.parkwhiz.com/developers/
+* Bitcoin APIs: https://bitcoinaverage.com/api.htm https://www.kraken.com/help/api https://www.bitstamp.net/api/ https://coinbase.com/docs/api/overview https://www.bitfinex.com/pages/api
+* ProgranmableWeb;s API Directory: http://www.programmableweb.com/apis
 
 ### Resources/How-to’s/Inspirations/Existing tools for ideas, etc..
 
@@ -71,7 +76,8 @@ Other public data resources that you might want to consider for mash-ups/correla
 * Fisher Baseball. http://www.fisherbaseball.com
 * How to build a retrosheet database http://www.hardballtimes.com/main/blog_article/building-a-retrosheet-database-the-short-form/
 * [Baseline Cherrypicker](http://benschmidt.org/mvp/) - Ben Schmidt's visualization of cumulative baseball statistics
-
+* Interesting read from Pennant App creator Steve Varga 
+http://www.creativeapplications.net/openframeworks/pennant-ipad-openframeworks/
 
 Also see our inspiration blog at http://baseballhackday.tumblr.com/
 
@@ -83,10 +89,7 @@ Also see our inspiration blog at http://baseballhackday.tumblr.com/
 * Compute Engine: http://goo.gl/APdlg
 * Splunk Developer Overview - http://dev.splunk.com/ Splunk on GitHub - https://github.com/splunk
 * CloudAnt https://cloudant.com/
-* Open Tok: http://www.tokbox.com/opentok/api/documentation/gettingstarted
 * iOS/Android Getting Started apps, as well as Server side SDKs to generate sessions:https://github.com/opentok
 * Nearly Free Speech https://www.nearlyfreespeech.net/
 * Digital Ocean https://www.digitalocean.com/
 * Amazon AWS http://aws.amazon.com/
-* Interesting read from Pennant App creator Steve Varga 
-http://www.creativeapplications.net/openframeworks/pennant-ipad-openframeworks/
