@@ -48,6 +48,8 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * PHP Gameday API inspired by Timothy Fisher's Ruby API https://github.com/jasonrhodes/GamedayAPI_PHP
 * Python abstraction layer for MLB.com information API https://github.com/wellsoliver/py-mlb
 * Python scripts to pull down MLB Gameday files into a database https://github.com/wellsoliver/py-gameday
+* Perl modules to pull down MLB Gameday files into a MongoDB database https://github.com/kruser/atbat-mongodb (as used by http://pitchfx.org)
+* Complete forkable stats website http://pitchfx.org
 * Historical Stats of Japanese Baseball: https://docs.google.com/document/d/1SIOq8Px0Rrj_Cu3rwyGgHh00w8o685PC6m8S5N0uvnk/view?pli=1
 
 ### Design
