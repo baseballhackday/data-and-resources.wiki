@@ -51,6 +51,7 @@ That’s it. Go crazy. No need to keep things neat. Thanks!
 * Perl modules to pull down MLB Gameday files into a MongoDB database https://github.com/kruser/atbat-mongodb (as used by http://pitchfx.org)
 * Complete forkable stats website http://pitchfx.org
 * Historical Stats of Japanese Baseball: https://docs.google.com/document/d/1SIOq8Px0Rrj_Cu3rwyGgHh00w8o685PC6m8S5N0uvnk/view?pli=1
+* "Retrolahman" baseball database.  A Docker container of a CouchDB database combining both the historical Retrosheet data with the more stats-oriented data from Sean Lahman's baseball database.  1920 thru 2012.  http://blog.narf.io/retrolahman 
 
 ### Design
 
