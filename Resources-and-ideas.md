@@ -1,27 +1,26 @@
 ### Submit and share your resources and ideas here! This document is publicly editable.
 
-# Boston/Philadelphia Baseball Hack Day 2014
+# Boston/Philadelphia/Montreal Baseball Hack Day 2015
 
-**Boston: March 2, 2014 [baseballhackday.com/boston](http://baseballhackday.com/boston)**
-**Philadelphia: April 6, 2014 [baseballhackday.com/philly](http://baseballhackday.com/philly)**
-
-*Register now at [ticketleap for Boston](http://boston-baseballhackday.ticketleap.com/2014-boston/), and  [ticketleap for Philly](http://philly-baseball-hackday.ticketleap.com/2014/)*
+**Boston: March 28, 2015 [baseballhackday.com/boston](http://baseballhackday.com/boston)**
+**Philadelphia: March 28, 2015 [baseballhackday.com/philly](http://baseballhackday.com/philly)**
+**Montreal: March 28, 2015 [mtlbaseballhackday.com](http://mtlbaseballhackday.com/)**
 
 See past versions of this document: [2012 Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
  [2013 Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
 
-Also see inspiration blog at http://baseballhackday.tumblr.com/
+Also see inspiration blog at [http://baseballhackday.tumblr.com/](http://baseballhackday.tumblr.com/)
 
-In preparation for the third annual Boston Baseball Hack Day 2014 on March 2 2014 at the Boston Globe, we’d like to collect as much “raw material” as possible for participants to get an idea for the project. Our goal here is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration.
+In preparation for our annual Baseball Hack Day, we’d like to collect as much “raw material” as possible for participants to get an idea for the project. Our goal here is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration for many years to come.
 
 To avoid re-inventing the wheel, we encourage you to just link to other resources -- e.g., if you’ve already compiled a great list, or written a blog post, or know of another great API list -- please just copy & paste that link right here into this wiki.
 
-That’s it. Go crazy. No need to keep things neat. Thanks!
+That’s it. Go crazy. If you find old link, try ~~strike it through with a comment~~
 
 ### APIs/Data source/Feed
 
-* **Sports Data API**: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and support http://developer.sportsdatallc.com/docs/read/MLB_API Baseball Hack Day Portal: http://developer.sportsdatallc.com/baseball **2014 SPONSOR THANK YOU!**
-* **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21  **2014 SPONSOR THANK YOU!**
+* **Sports Data API**: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and support http://developer.sportsdatallc.com/docs/read/MLB_API Baseball Hack Day Portal: http://developer.sportsdatallc.com/baseball **2014 and 2015 SPONSOR THANK YOU!**
+* **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. 2014 SPONSOR THANK YOU!
 
 * ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 2013 Sponsor, Thank you!
 
