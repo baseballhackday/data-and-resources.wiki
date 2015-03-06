@@ -53,6 +53,7 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 * "Retrolahman" baseball database.  A Docker container of a CouchDB database combining both the historical Retrosheet data with the more stats-oriented data from Sean Lahman's baseball database.  1920 thru 2012.  http://blog.narf.io/retrolahman 
 * PostgreSQL Retrosheet SQL cookbook - https://github.com/mattdennewitz/retrosheet-queries
 * Retrosheet Pitch Sequence Parser (for decomposing sequences into ball-strike count states) - https://github.com/mattdennewitz/retrosheet-pitch-sequences
+* MARCEL projections in SQL - https://medium.com/@mattdennewitz/tinkering-with-marcel-pt-1-3cb1f9edb36d
 
 ### Design
 
