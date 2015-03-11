@@ -32,6 +32,7 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 * Wells Oliver http://baseball.wellsoliver.com/
 * Sean Lahman's Baseball Database http://www.seanlahman.com/baseball-archive/statistics/
 * Sean Lahman’s Open Source Sports http://www.seanlahman.com/open-source-sports/
+* Lahman Baseball Database project http://lahman.r-forge.r-project.org/
 * Erik Berg's xmlstats API https://erikberg.com/api
 * Ruby Gameday API https://github.com/timothyf/gameday_api
 * From creator of http://www.fisherbaseball.com, stats visualizations and pitchfx data & https://github.com/timothyf/gameday_api "If using the Gameday API for your event, I would be happy to provide support." Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
@@ -54,6 +55,8 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 * PostgreSQL Retrosheet SQL cookbook - https://github.com/mattdennewitz/retrosheet-queries
 * Retrosheet Pitch Sequence Parser (for decomposing sequences into ball-strike count states) - https://github.com/mattdennewitz/retrosheet-pitch-sequences
 * MARCEL projections in SQL - https://medium.com/@mattdennewitz/tinkering-with-marcel-pt-1-3cb1f9edb36d
+* Introduction to pitchRx package http://cpsievert.github.io/pitchRx/ [source](https://github.com/cpsievert/pitchRx)
+* openWAR https://baseballwithr.wordpress.com/2014/03/17/introduction-to-openwar/
 
 ### Design
 
