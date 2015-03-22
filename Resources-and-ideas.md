@@ -58,6 +58,12 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 * Introduction to pitchRx package http://cpsievert.github.io/pitchRx/ [source](https://github.com/cpsievert/pitchRx)
 * openWAR https://baseballwithr.wordpress.com/2014/03/17/introduction-to-openwar/
 
+### Ticket Pricing
+* Stubhub https://developer.stubhub.com/store/
+* Seatgeek http://platform.seatgeek.com/
+* Ticketmaster (need access to their private api) http://stackoverflow.com/questions/15835558/ticketmaster-api-buy-tickets-within-website
+* Ticketcity http://www.programmableweb.com/api/ticketcity
+
 ### Design
 
 * Team Colors - http://teamcolors.arc90.com/ - is a reference of HEX values for the brand colors of major league sporting teams. Includes SVG logos. Source on GitHub: https://github.com/arc90/teamcolors
