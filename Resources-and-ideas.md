@@ -23,7 +23,7 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 * **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
 
 * ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 2013 Sponsor, Thank you!
-* MLB Master Scoreboard:  http://mlb.mlb.com/gdcross/components/game/mlb/year_2015/month_03/day_28/master_scoreboard.json
+* MLB Master Scoreboard: http://mlb.mlb.com/gdcross/components/game/mlb/year_2015/month_03/day_28/master_scoreboard.json
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
 * Baseball databank http://www.baseball-databank.org/
 * Retrosheet http://www.retrosheet.org
@@ -57,6 +57,7 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 * MARCEL projections in SQL - https://medium.com/@mattdennewitz/tinkering-with-marcel-pt-1-3cb1f9edb36d
 * Introduction to pitchRx package http://cpsievert.github.io/pitchRx/ [source](https://github.com/cpsievert/pitchRx)
 * openWAR https://baseballwithr.wordpress.com/2014/03/17/introduction-to-openwar/
+* List of MLB players and their mlb.com ids listed under "MLBCODE": http://www.baseballprospectus.com/sortable/playerids/playerid_list.csv
 
 ### Ticket Pricing
 * Stubhub https://developer.stubhub.com/store/
