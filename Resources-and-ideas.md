@@ -65,6 +65,10 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 * Ticketcity http://www.programmableweb.com/api/ticketcity
 
 ### Design
+* Player Head Shots:
+http://gdx.mlb.com/images/gameday/mugshots/mlb/545361@4x.jpg
+* Player Action Shots:
+http://losangeles.angels.mlb.com/images/players/525x330/545361.jpg 
 * Team Style and Logo Properties - http://mlb.mlb.com/shared/properties/style/cle.json
 * Team Colors - http://teamcolors.arc90.com/ - is a reference of HEX values for the brand colors of major league sporting teams. Includes SVG logos. Source on GitHub: https://github.com/arc90/teamcolors
 * Team Logos as an icon font http://daigofuji.github.io/bbclub-font/
