@@ -65,7 +65,7 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 * Ticketcity http://www.programmableweb.com/api/ticketcity
 
 ### Design
-
+* Team Style Properties - http://mlb.mlb.com/shared/properties/style/mlb.json
 * Team Colors - http://teamcolors.arc90.com/ - is a reference of HEX values for the brand colors of major league sporting teams. Includes SVG logos. Source on GitHub: https://github.com/arc90/teamcolors
 * Team Logos as an icon font http://daigofuji.github.io/bbclub-font/
 
