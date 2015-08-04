@@ -91,7 +91,6 @@ Other public data resources that you might want to consider for mash-ups/correla
 * Boston https://data.cityofboston.gov/
 * parking data free api http://www.parkwhiz.com/developers/
 * Bitcoin APIs: https://bitcoinaverage.com/api.htm https://www.kraken.com/help/api https://www.bitstamp.net/api/ https://coinbase.com/docs/api/overview https://www.bitfinex.com/pages/api
-* ProgranmableWeb's API Directory: http://www.programmableweb.com/apis
 
 ### Resources/How-to’s/Inspirations/Existing tools for ideas, etc..
 
