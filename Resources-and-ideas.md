@@ -2,10 +2,6 @@
 
 # Boston/Philadelphia/Montreal/Chicago/San Fran Baseball Hack Day 2016
 
-**Boston: March 28, 2015 [baseballhackday.com/boston](http://baseballhackday.com/boston)**
-**Philadelphia: March 28, 2015 [baseballhackday.com/philly](http://baseballhackday.com/philly)**
-**Montreal: March 28, 2015 [mtlbaseballhackday.com](http://mtlbaseballhackday.com/)**
-
 See past versions of this document: [2012 Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
  [2013 Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
 
