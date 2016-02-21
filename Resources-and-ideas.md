@@ -1,6 +1,6 @@
 ### Submit and share your resources and ideas here! This document is publicly editable.
 
-# Boston/Philadelphia/Montreal Baseball Hack Day 2015
+# Boston/Philadelphia/Montreal/Chicago/San Fran Baseball Hack Day 2016
 
 **Boston: March 28, 2015 [baseballhackday.com/boston](http://baseballhackday.com/boston)**
 **Philadelphia: March 28, 2015 [baseballhackday.com/philly](http://baseballhackday.com/philly)**
@@ -19,7 +19,8 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 
 ### APIs/Data source/Feed
 
-* **Sports Data API**: http://developer.sportsdatallc.com/docs  -- Sports Data LLC will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and support http://developer.sportsdatallc.com/docs/read/MLB_API Baseball Hack Day Portal: http://developer.sportsdatallc.com/baseball **2014 and 2015 SPONSOR THANK YOU!**
+* **StattleShip Baseball API**: TBA
+* **SportRader API**: http://developer.sportsdatallc.com/docs  -- SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and support http://developer.sportsdatallc.com/docs/read/MLB_API Baseball Hack Day Portal: http://developer.sportsdatallc.com/baseball **2014, 2015 and 2016 SPONSOR THANK YOU!**
 * **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
 
 * ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 2013 Sponsor, Thank you!
