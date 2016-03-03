@@ -14,7 +14,12 @@ To avoid re-inventing the wheel, we encourage you to just link to other resource
 That’s it. Go crazy. If you find old link, try ~~strike it through with a comment~~
 
 ### APIs/Data source/Feed
-
+* **mlbprobablepitchers** - Retrieve list of probable pitchers for a given day https://github.com/jaw187/mlbprobablepitchers
+* **mlbweather** - Retrieve current hourly forcast for all active mlb venues https://github.com/jaw187/mlbweather
+* **mlbplays** - Retrieve all of the MLB Gameday plays for a given day https://github.com/jaw187/mlbplays
+* **mlbgames** - Retrieve MLB games for a given day https://github.com/jaw187/mlbgames
+* **mlbboxscores** - Retrieve MLB Boxscores for a given day https://github.com/jaw187/mlbboxscores
+* **mlbplayers** - Retrieve MLB Gameday Player Data for a given day https://github.com/jaw187/mlbplayers
 * **StattleShip Baseball API**: TBA
 * **SportRader API**: http://developer.sportsdatallc.com/docs  -- SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and support http://developer.sportsdatallc.com/docs/read/MLB_API Baseball Hack Day Portal: http://developer.sportsdatallc.com/baseball **2014, 2015 and 2016 SPONSOR THANK YOU!**
 * **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
