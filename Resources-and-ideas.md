@@ -24,7 +24,7 @@ That’s it. Go crazy. If you find old link, try ~~strike it through with a comm
 * **SportRader API**: http://developer.sportsdatallc.com/docs  -- SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their API. and someone will be there for a demonstration and support http://developer.sportsdatallc.com/docs/read/MLB_API Baseball Hack Day Portal: http://developer.sportsdatallc.com/baseball **2014, 2015 and 2016 SPONSOR THANK YOU!**
 * **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
 
-* ESPN API: http://developer.espn.com/ ESPN - http://developer.espn.com/docs 2013 Sponsor, Thank you!
+* ESPN API: http://developer.espn.com/ http://developer.espn.com/docs [DEPRECATED] 2013 Sponsor, Thank you!
 * MLB Properties:
 http://mlb.com/properties/mlb_properties.xml
 * MLB Master Scoreboard: http://mlb.mlb.com/gdcross/components/game/mlb/year_2015/month_03/day_28/master_scoreboard.json
