@@ -14,6 +14,7 @@ To avoid re-inventing the wheel, we encourage you to just link to other resource
 That’s it. Go crazy. If you find old link, try ~~strike it through with a comment~~
 
 ### APIs/Data source/Feed
+* **Statcast leaderboards** http://m.mlb.com/lookup/json/named.psc_leader_hit_hr_dist.bam?season=2015&game_type=%27D%27&game_type=%27L%27&game_type%27W%27&game_type=%27F%27&min_hip_count=15
 * **mlbprobablepitchers** - Retrieve list of probable pitchers for a given day https://github.com/jaw187/mlbprobablepitchers
 * **mlbweather** - Retrieve current hourly forcast for all active mlb venues https://github.com/jaw187/mlbweather
 * **mlbplays** - Retrieve all of the MLB Gameday plays for a given day https://github.com/jaw187/mlbplays
