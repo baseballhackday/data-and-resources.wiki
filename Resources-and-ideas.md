@@ -34,7 +34,7 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * MLB Master Scoreboard: http://mlb.mlb.com/gdcross/components/game/mlb/year_2015/month_03/day_28/master_scoreboard.json
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
 * Baseball databank http://www.baseball-databank.org/
-* Retrosheet http://www.retrosheet.org
+* Retrosheet http://www.retrosheet.org 
 * MLB.com GameDay data http://gd2.mlb.com/components/game/mlb/
 * Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
 * Wells Oliver http://baseball.wellsoliver.com/
@@ -122,3 +122,4 @@ Also see our inspiration blog at http://baseballhackday.tumblr.com/
 * Nearly Free Speech https://www.nearlyfreespeech.net/
 * Digital Ocean https://www.digitalocean.com/
 * Amazon AWS http://aws.amazon.com/
+* Azure: full-featured public cloud with [Web Sites](https://azure.microsoft.com/en-us/pricing/details/app-service/) and some other services handy in hackathons available free - http://aka.ms/iaas
