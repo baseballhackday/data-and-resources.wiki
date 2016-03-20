@@ -34,7 +34,9 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * MLB Master Scoreboard: http://mlb.mlb.com/gdcross/components/game/mlb/year_2015/month_03/day_28/master_scoreboard.json
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
 * Baseball databank http://www.baseball-databank.org/
-* Retrosheet http://www.retrosheet.org 
+* Retrosheet http://www.retrosheet.org - both a file format for game data, and a source of historical data
+* RetroSheet data in mysql format (downloadable) http://www.baseballheatmaps.com/retrosheet-database-download/
+* Retrosheet Pitch Sequence Parser (for decomposing sequences into ball-strike count states) - https://github.com/mattdennewitz/retrosheet-pitch-sequences
 * MLB.com GameDay data http://gd2.mlb.com/components/game/mlb/
 * Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
 * Wells Oliver http://baseball.wellsoliver.com/
@@ -48,7 +50,6 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Yahoo Fantasy Sports API - http://developer.yahoo.com/fantasysports/guide/
 * David Keeney put the Baseball Databank into an online database, where you (anonymously even) can query the database with SQL. Look at: http://baseball.rdbhost.com
 * Excellent source of updated baseball data http://www.baseballheatmaps.com/
-* RetroSheet data in mysql format (downloadable) http://www.baseballheatmaps.com/retrosheet-database-download/
 * An exploration salaries and payrolls across MLB teams and players https://github.com/chelm/mlb_viz
 * Processes MLB GameDay XML to produce a boxscore object (Node.js) https://github.com/rockinghorse/gameday-boxscore
 * Retrieves data from MLB's GameDay servers (Node.js) https://github.com/rockinghorse/gameday-fetch
@@ -62,7 +63,6 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Historical Stats of Japanese Baseball: https://docs.google.com/document/d/1SIOq8Px0Rrj_Cu3rwyGgHh00w8o685PC6m8S5N0uvnk/view?pli=1
 * "Retrolahman" baseball database.  A Docker container of a CouchDB database combining both the historical Retrosheet data with the more stats-oriented data from Sean Lahman's baseball database.  1920 thru 2012.  http://blog.narf.io/retrolahman 
 * PostgreSQL Retrosheet SQL cookbook - https://github.com/mattdennewitz/retrosheet-queries
-* Retrosheet Pitch Sequence Parser (for decomposing sequences into ball-strike count states) - https://github.com/mattdennewitz/retrosheet-pitch-sequences
 * MARCEL projections in SQL - https://medium.com/@mattdennewitz/tinkering-with-marcel-pt-1-3cb1f9edb36d
 * Introduction to pitchRx package http://cpsievert.github.io/pitchRx/ [source](https://github.com/cpsievert/pitchRx)
 * openWAR https://baseballwithr.wordpress.com/2014/03/17/introduction-to-openwar/
