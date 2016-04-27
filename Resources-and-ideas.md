@@ -51,8 +51,8 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * David Keeney put the Baseball Databank into an online database, where you (anonymously even) can query the database with SQL. Look at: http://baseball.rdbhost.com
 * Excellent source of updated baseball data http://www.baseballheatmaps.com/
 * An exploration salaries and payrolls across MLB teams and players https://github.com/chelm/mlb_viz
-* Processes MLB GameDay XML to produce a boxscore object (Node.js) https://github.com/rockinghorse/gameday-boxscore
-* Retrieves data from MLB's GameDay servers (Node.js) https://github.com/rockinghorse/gameday-fetch
+* ~~Processes MLB GameDay XML to produce a boxscore object (Node.js) https://github.com/rockinghorse/gameday-boxscore~~
+* ~~Retrieves data from MLB's GameDay servers (Node.js) https://github.com/rockinghorse/gameday-fetch~~
 * Modifies the times listed on the MLB.tv media center to have times in your time zone of choice rather than Eastern Time https://github.com/int3h/MLB.tv-Time-Zones
 * A Ruby library for retrieving current Major League Baseball players, managers, teams, divisions, and leagues. https://github.com/sferik/mlb
 * PHP Gameday API inspired by Timothy Fisher's Ruby API https://github.com/jasonrhodes/GamedayAPI_PHP
