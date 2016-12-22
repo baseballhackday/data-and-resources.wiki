@@ -107,6 +107,7 @@ Other public data resources that you might want to consider for mash-ups/correla
 * [Baseline Cherrypicker](http://benschmidt.org/mvp/) - Ben Schmidt's visualization of cumulative baseball statistics
 * Interesting read from Pennant App creator Steve Varga 
 http://www.creativeapplications.net/openframeworks/pennant-ipad-openframeworks/
+* [How to Create Pitch Charts with Python](https://gavinr.com/2016/12/22/create-pitch-charts-python/) - Blog post on scraping pitch data from yahoo.com using Python.
 
 Also see our inspiration blog at http://baseballhackday.tumblr.com/
 
