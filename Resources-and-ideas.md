@@ -44,6 +44,7 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Sean Lahman’s Open Source Sports http://www.seanlahman.com/open-source-sports/
 * Lahman Baseball Database project http://lahman.r-forge.r-project.org/
 * Erik Berg's xmlstats API https://erikberg.com/api
+* MySportsFeeds API: https://www.mysportsfeeds.com
 * Ruby Gameday API https://github.com/timothyf/gameday_api
 * Python Gameday API https://github.com/zachpanz88/mlbgame
 * From creator of http://www.fisherbaseball.com, stats visualizations and pitchfx data & https://github.com/timothyf/gameday_api "If using the Gameday API for your event, I would be happy to provide support." Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
