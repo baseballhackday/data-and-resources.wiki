@@ -1,17 +1,17 @@
 ### Submit and share your resources and ideas here! This document is publicly editable.
 
-# Boston/Philadelphia/Montreal/Chicago/San Fran Baseball Hack Day 2016
+# Baseball Hack Day 2017! MARCH 25
 
 See past versions of this document: [2012 Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
  [2013 Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
 
 Also see inspiration blog at [http://baseballhackday.tumblr.com/](http://baseballhackday.tumblr.com/)
 
-In preparation for our annual Baseball Hack Day, we’d like to collect as much “raw material” as possible for participants to get an idea for the project. Our goal here is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration for many years to come.
+In preparation for our annual Baseball Hack Day, we’d like to collect as much “raw material” as possible for participants to get an idea for the project. Our goal here is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration for many years to come. 
 
-To avoid re-inventing the wheel, we encourage you to just link to other resources -- e.g., if you’ve already compiled a great list, or written a blog post, or know of another great API list -- please just copy & paste that link right here into this wiki.
+To avoid re-inventing the wheel, we encourage you to just link to other resources -- e.g., if you’ve already compiled a great list, or written a blog post, or know of another great API list -- please just copy & paste that link right here into this wiki. 
 
-That’s it. Go crazy. If you find old link, try ~~strike it through with a comment~~
+That’s it. Go crazy. Feel free to edit for clarity. If you find old link, try ~~strike it through with a comment~~
 
 ### APIs/Data source/Feed
 * **Statcast leaderboards** http://m.mlb.com/lookup/json/named.psc_leader_hit_hr_dist.bam?season=2015&game_type=%27D%27&game_type=%27L%27&game_type%27W%27&game_type=%27F%27&min_hip_count=15
