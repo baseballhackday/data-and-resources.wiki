@@ -125,3 +125,4 @@ Also see our inspiration blog at http://baseballhackday.tumblr.com/
 * Digital Ocean https://www.digitalocean.com/
 * Amazon AWS http://aws.amazon.com/
 * Azure: full-featured public cloud with [Web Sites](https://azure.microsoft.com/en-us/pricing/details/app-service/) and some other services handy in hackathons available free - http://aka.ms/iaas
+* Loopy: make cool visualizations http://ncase.me/loopy/
