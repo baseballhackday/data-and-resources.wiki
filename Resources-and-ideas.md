@@ -40,6 +40,7 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * MLB.com GameDay data http://gd2.mlb.com/components/game/mlb/
 * Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
 * Wells Oliver http://baseball.wellsoliver.com/
+* Spatially Processesed (GIS Data) 2D and 3D MLB PITCHf/x data: https://arcg.is/11LLee
 * Sean Lahman's Baseball Database http://www.seanlahman.com/baseball-archive/statistics/
 * Sean Lahman’s Open Source Sports http://www.seanlahman.com/open-source-sports/
 * Lahman Baseball Database project http://lahman.r-forge.r-project.org/
