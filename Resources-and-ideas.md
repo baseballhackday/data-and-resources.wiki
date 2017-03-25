@@ -31,6 +31,8 @@ http://m.mlb.com/ws/search/MediaSearchService?query=most%20popular&start=0&hitsP
 http://mlb.com/properties/mlb_properties.xml
 http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27Y%27&all_star_sw=%27N%27
 * MLB Master Scoreboard: http://mlb.mlb.com/gdcross/components/game/mlb/year_2015/month_03/day_28/master_scoreboard.json
+* Baseball Prospectus Hitter Tunnels data http://www.baseballprospectus.com/sortable/hitter_tunnels.php
+* Baseball Savant Statcast Search https://baseballsavant.mlb.com/statcast_search
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
 * Baseball databank http://www.baseball-databank.org/
 * Retrosheet http://www.retrosheet.org - both a file format for game data, and a source of historical data
