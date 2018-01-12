@@ -72,6 +72,7 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Introduction to pitchRx package http://cpsievert.github.io/pitchRx/ [source](https://github.com/cpsievert/pitchRx)
 * openWAR https://baseballwithr.wordpress.com/2014/03/17/introduction-to-openwar/
 * List of MLB players and their mlb.com ids listed under "MLBCODE": http://www.baseballprospectus.com/sortable/playerids/playerid_list.csv
+* Baseball Stats from Stats Crew https://www.statscrew.com/baseball/
 
 ### Ticket Pricing
 * Stubhub https://developer.stubhub.com/store/
