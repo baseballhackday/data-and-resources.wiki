@@ -1,6 +1,6 @@
 ### Submit and share your resources and ideas here! This document is publicly editable.
 
-# Baseball Hack Day 2017! MARCH 25
+# Baseball Hack Day 2018! MARCH 17
 
 See past versions of this document: [2012 Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
  [2013 Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
