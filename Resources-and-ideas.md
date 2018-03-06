@@ -2,16 +2,11 @@
 
 # Baseball Hack Day 2018! MARCH 17
 
-See past versions of this document: [2012 Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
- [2013 Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
-
-Also see inspiration blog at [http://baseballhackday.tumblr.com/](http://baseballhackday.tumblr.com/)
-
-In preparation for our annual Baseball Hack Day, we’d like to collect as much “raw material” as possible for participants to get an idea for the project. Our goal here is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration for many years to come. 
+For Baseball Hack Day, we are collecting/crowdsourcing as much “raw material” as possible for participants to get an idea for the project here. Our goal is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration for many years to come. 
 
 To avoid re-inventing the wheel, we encourage you to just link to other resources -- e.g., if you’ve already compiled a great list, or written a blog post, or know of another great API list -- please just copy & paste that link right here into this wiki. 
 
-That’s it. Go crazy. Feel free to edit for clarity. If you find old link, try ~~strike it through with a comment~~
+That’s it. Feel free to edit for clarity. If you find an old link, try ~~strike it through with a comment~~
 
 ### APIs/Data source/Feed
 * **Statcast leaderboards** http://m.mlb.com/lookup/json/named.psc_leader_hit_hr_dist.bam?season=2015&game_type=%27D%27&game_type=%27L%27&game_type%27W%27&game_type=%27F%27&min_hip_count=15
@@ -22,8 +17,7 @@ That’s it. Go crazy. Feel free to edit for clarity. If you find old link, try 
 * **mlbboxscores** - Retrieve MLB Boxscores for a given day https://github.com/jaw187/mlbboxscores
 * **mlbplayers** - Retrieve MLB Gameday Player Data for a given day https://github.com/jaw187/mlbplayers
 * **StattleShip Baseball API**: [api.stattleship.com](https://api.stattleship.com/) Explore our [Developer Documentation](http://developers.stattleship.com/) and [Get Your API Token](https://www.stattleship.com/) to see what's possible. SDKs Rails developer? Data science guru? We got your SDK! RubyGem: https://github.com/stattleship/stattleship-ruby R Wrapper: https://github.com/stattleship/stattleship-r 
-* **SportRader API**: SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their RealTime game data API. http://developer.sportradar.com/files/index.html Baseball Hack Day Portal: http://developer.sportradar.com/Baseball_Hack_Day **2014, 2015, 2016 and 2017 SPONSOR THANK YOU!**
-* **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
+* **SportRader API**: SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their RealTime game data API. http://developer.sportradar.com/files/index.html Baseball Hack Day Portal: http://developer.sportradar.com/Baseball_Hack_Day **2014, 2015, 2016, 2017, nd 2018 SPONSOR THANK YOU!**
 * ESPN API:1 ~http://developer.espn.com/~ ~http://eveloper.espn.com/docs~ [DEPRECATED] 2013 Sponsor, Thank you!
 * MLB Media Search Service:
 http://m.mlb.com/ws/search/MediaSearchService?query=most%20popular&start=0&hitsPerPage=18&type=json&sort=desc&sort_type=date
@@ -37,7 +31,7 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Baseball databank http://www.baseball-databank.org/
 * Retrosheet http://www.retrosheet.org - both a file format for game data, and a source of historical data
 * RetroSheet data in mysql format (downloadable) http://www.baseballheatmaps.com/retrosheet-database-download/
-* Retrosheet Pitch Sequence Parser (for decomposing sequences into ball-strike count states) - https://github.com/mattdennewitz/retrosheet-pitch-sequences
+* Retrosheet Pitch Sequence Parser (for decomposing sequences into ball-strike count states) - https://github.com/mattdennewitz/retrosheet-pitch-sequencesss
 * MLB.com GameDay data http://gd2.mlb.com/components/game/mlb/
 * Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
 * Wells Oliver http://baseball.wellsoliver.com/
@@ -75,8 +69,8 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Baseball Stats from Stats Crew https://www.statscrew.com/baseball/
 
 ### Ticket Pricing
+* **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
 * Stubhub https://developer.stubhub.com/store/
-* Seatgeek http://platform.seatgeek.com/
 * Ticketmaster (need access to their private api) http://stackoverflow.com/questions/15835558/ticketmaster-api-buy-tickets-within-website
 * Ticketcity http://www.programmableweb.com/api/ticketcity
 
@@ -90,13 +84,13 @@ http://losangeles.angels.mlb.com/images/players/525x330/545361.jpg
 * Team Logos as an icon font http://daigofuji.github.io/bbclub-font/
 
 ### Non sports
-Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building Friday night):
-* Weather - http://www.wunderground.com/weather/api/, https://developer.forecast.io/
-* US Census data - http://www.census.gov/developers/
+Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building):
+* Weather - http://www.wunderground.com/weather/api/, https://developer.forecast.io/, https://openweathermap.org/api, https://www.ncdc.noaa.gov/cdo-web/webservices/v2
+* US Census data - http://www.census.gov/developers/ https://censusreporter.org/ 
 * US public health - http://www.healthdata.gov/
 * NYC - https://data.cityofnewyork.us/
-* Music data - https://developer.spotify.com/technologies/web-api/ or http://www.last.fm/api
-* Movies data - http://www.deanclatworthy.com/imdb/
+* Music data - https://developer.spotify.com/web-api/ or http://www.last.fm/api
+* Movies data - http://www.deanclatworthy.com/imdb/ http://www.omdbapi.com/ 
 * Programmable Web's API directory - http://www.programmableweb.com/apis
 * Google's API directory - http://www.google.com/publicdata/directory
 * Azure's API directory - https://datamarket.azure.com/browse/data?price=free
@@ -104,6 +98,7 @@ Other public data resources that you might want to consider for mash-ups/correla
 * Boston https://data.cityofboston.gov/
 * parking data free api http://www.parkwhiz.com/developers/
 * Bitcoin APIs: https://bitcoinaverage.com/api.htm https://www.kraken.com/help/api https://www.bitstamp.net/api/ https://coinbase.com/docs/api/overview https://www.bitfinex.com/pages/api
+
 
 ### Resources/How-to’s/Inspirations/Existing tools for ideas, etc..
 
@@ -137,3 +132,13 @@ Also, see our inspiration blog at http://baseballhackday.tumblr.com/
 * Splunk Developer Overview - http://dev.splunk.com/ Splunk on GitHub - https://github.com/splunk
 * CloudAnt: A highly scalable and performant JSON database service https://cloudant.com/
 * Android Developer: Build Your First App https://developer.android.com/training/basics/firstapp/index.html
+
+
+
+
+
+
+
+
+See past versions of this document: [2012 Google Doc](https://docs.google.com/document/d/1ERjzJk2l4lmsq3D11XDH0lL7d8PYCqqBkpj4xN1da-w/edit?usp=sharing)
+ [2013 Google Doc](https://docs.google.com/document/d/1sYJfPtEf9YGQmtpTojw-L-TZnMYnN1Gi-S_5WtYY-mk/edit?usp=sharing)
