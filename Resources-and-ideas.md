@@ -132,3 +132,5 @@ Also see our inspiration blog at http://baseballhackday.tumblr.com/
 * Amazon AWS http://aws.amazon.com/
 * Azure: full-featured public cloud with [Web Sites](https://azure.microsoft.com/en-us/pricing/details/app-service/) and some other services handy in hackathons available free - http://aka.ms/iaas
 * Loopy: make cool visualizations http://ncase.me/loopy/
+* Flutter: Build beautiful native apps in record time https://flutter.io/
+* Hugo: The world’s fastest framework for building websites https://gohugo.io/
