@@ -116,21 +116,24 @@ http://www.creativeapplications.net/openframeworks/pennant-ipad-openframeworks/
 * [How to Create Pitch Charts with Python](https://gavinr.com/2016/12/22/create-pitch-charts-python/) - Blog post on scraping pitch data from yahoo.com using Python.
 * [How to Make a Twitter Bot in Under an Hour](https://medium.com/science-friday-footnotes/how-to-make-a-twitter-bot-in-under-an-hour-259597558acf#.k8ounyci7)
 
-Also see our inspiration blog at http://baseballhackday.tumblr.com/
+Also, see our inspiration blog at http://baseballhackday.tumblr.com/
 
-### Tools
-
+### Server/Hosting
 * Dot Cloud https://www.dotcloud.com/
 * Heroku https://devcenter.heroku.com/
 * Google https://developers.google.com/cloud/ 
-* Compute Engine: http://goo.gl/APdlg
-* Splunk Developer Overview - http://dev.splunk.com/ Splunk on GitHub - https://github.com/splunk
-* CloudAnt https://cloudant.com/
-* iOS/Android Getting Started apps, as well as Server side SDKs to generate sessions:https://github.com/opentok
 * Nearly Free Speech https://www.nearlyfreespeech.net/
 * Digital Ocean https://www.digitalocean.com/
 * Amazon AWS http://aws.amazon.com/
 * Azure: full-featured public cloud with [Web Sites](https://azure.microsoft.com/en-us/pricing/details/app-service/) and some other services handy in hackathons available free - http://aka.ms/iaas
+* GitHub Pages: Websites for you and your projects. Hosted directly from your GitHub repository. https://pages.github.com/
+
+###  Tools
+* iOS/Android Getting Started apps, as well as Server side SDKs to generate sessions: https://github.com/opentok
+* Firebase: helps you build better mobile apps and grow your business https://firebase.google.com/
 * Loopy: make cool visualizations http://ncase.me/loopy/
 * Flutter: Build beautiful native apps in record time https://flutter.io/
 * Hugo: The world’s fastest framework for building websites https://gohugo.io/
+* Splunk Developer Overview - http://dev.splunk.com/ Splunk on GitHub - https://github.com/splunk
+* CloudAnt: A highly scalable and performant JSON database service https://cloudant.com/
+* Android Developer: Build Your First App https://developer.android.com/training/basics/firstapp/index.html
