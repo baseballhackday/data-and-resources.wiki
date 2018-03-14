@@ -67,7 +67,7 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * openWAR https://baseballwithr.wordpress.com/2014/03/17/introduction-to-openwar/
 * List of MLB players and their mlb.com ids listed under "MLBCODE": http://www.baseballprospectus.com/sortable/playerids/playerid_list.csv
 * Baseball Stats from Stats Crew https://www.statscrew.com/baseball/
-* TheSportsDB - Free Open Sports Metadata and Artwork https://www.thesportsdb.com/league/4424
+* TheSportsDB - Free Open Sports Metadata and Artwork API https://www.thesportsdb.com/league/4424
 
 ### Ticket Pricing
 * **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
