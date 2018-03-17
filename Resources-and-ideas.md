@@ -17,7 +17,7 @@ That’s it. Feel free to edit for clarity. If you find an old link, try ~~strik
 * **mlbboxscores** - Retrieve MLB Boxscores for a given day https://github.com/jaw187/mlbboxscores
 * **mlbplayers** - Retrieve MLB Gameday Player Data for a given day https://github.com/jaw187/mlbplayers
 * **StattleShip Baseball API**: [api.stattleship.com](https://api.stattleship.com/) Explore our [Developer Documentation](http://developers.stattleship.com/) and [Get Your API Token](https://www.stattleship.com/) to see what's possible. SDKs Rails developer? Data science guru? We got your SDK! RubyGem: https://github.com/stattleship/stattleship-ruby R Wrapper: https://github.com/stattleship/stattleship-r 
-* **SportRader API**: SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their RealTime game data API. http://developer.sportradar.com/files/index.html Baseball Hack Day Portal: http://developer.sportradar.com/Baseball_Hack_Day **2014, 2015, 2016, 2017, nd 2018 SPONSOR THANK YOU!**
+* **SportRader API**: SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their RealTime game data API. http://developer.sportradar.com/files/index.html Baseball Hack Day Portal: ~http://developer.sportradar.com/Baseball_Hack_Day~ [BROKEN LINK] **2014, 2015, 2016, 2017, and 2018 SPONSOR THANK YOU!**
 * ESPN API:1 ~http://developer.espn.com/~ ~http://eveloper.espn.com/docs~ [DEPRECATED] 2013 Sponsor, Thank you!
 * MLB Media Search Service:
 http://m.mlb.com/ws/search/MediaSearchService?query=most%20popular&start=0&hitsPerPage=18&type=json&sort=desc&sort_type=date
