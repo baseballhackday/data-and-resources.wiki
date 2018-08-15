@@ -32,7 +32,7 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Retrosheet http://www.retrosheet.org - both a file format for game data, and a source of historical data
 * RetroSheet data in mysql format (downloadable) http://www.baseballheatmaps.com/retrosheet-database-download/
 * Retrosheet Pitch Sequence Parser (for decomposing sequences into ball-strike count states) - https://github.com/mattdennewitz/retrosheet-pitch-sequencesss
-* MLB.com GameDay data http://gd2.mlb.com/components/game/mlb/
+* MLB.com GameDay data http://gd2.mlb.com/components/game/mlb/ Now needs authorization, not usefull.
 * Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
 * Wells Oliver http://baseball.wellsoliver.com/
 * Spatially Processesed (GIS Data) 2D and 3D MLB PITCHf/x data: https://arcg.is/11LLee
