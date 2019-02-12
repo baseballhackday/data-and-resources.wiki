@@ -1,6 +1,6 @@
 ### Submit and share your resources and ideas here! This document is publicly editable.
 
-# Baseball Hack Day 2018! MARCH 17
+# Baseball Hack Day 2019! MARCH 9
 
 For Baseball Hack Day, we are collecting/crowdsourcing as much “raw material” as possible for participants to get an idea for the project here. Our goal is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball related, as well as existing tools/apps for inspiration for many years to come. 
 
@@ -87,6 +87,12 @@ http://losangeles.angels.mlb.com/images/players/525x330/545361.jpg
 
 ### Non sports
 Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building):
+Intuit's (2019 sponsor) Open Source projects can be found here:
+* https://opensource.intuit.com/
+* https://github.com/intuit
+QuickBooks integrations can be found here:
+* https://developer.intuit.com/app/developer/homepage
+* https://developer.intuit.com/app/developer/qbo/docs/develop
 * Weather - http://www.wunderground.com/weather/api/, https://developer.forecast.io/, https://openweathermap.org/api, https://www.ncdc.noaa.gov/cdo-web/webservices/v2
 * US Census data - http://www.census.gov/developers/ https://censusreporter.org/ 
 * US public health - http://www.healthdata.gov/
