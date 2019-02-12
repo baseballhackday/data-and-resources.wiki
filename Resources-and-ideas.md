@@ -87,10 +87,10 @@ http://losangeles.angels.mlb.com/images/players/525x330/545361.jpg
 
 ### Non sports
 Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building):
-Intuit's (2019 sponsor) Open Source projects can be found here:
+* Intuit's (2019 sponsor) Open Source projects can be found here:
 * https://opensource.intuit.com/
 * https://github.com/intuit
-QuickBooks integrations can be found here:
+* QuickBooks integrations can be found here:
 * https://developer.intuit.com/app/developer/homepage
 * https://developer.intuit.com/app/developer/qbo/docs/develop
 * Weather - http://www.wunderground.com/weather/api/, https://developer.forecast.io/, https://openweathermap.org/api, https://www.ncdc.noaa.gov/cdo-web/webservices/v2
