@@ -9,6 +9,7 @@ To avoid re-inventing the wheel, we encourage you to just link to other resource
 That’s it. Feel free to edit for clarity. If you find an old link, try ~~strike it through with a comment~~
 
 ### APIs/Data source/Feed
+* **MLB-StatsAPI** - Python 2/3 API Wrapper for MLB Stats API - retrieve data from newer MLB API, has some built-in functions for common queries, and supports advanced queries for data related to schedules, games, standings, stats, players, teams, etc. https://github.com/toddrob99/MLB-StatsAPI
 * **Statcast leaderboards** http://m.mlb.com/lookup/json/named.psc_leader_hit_hr_dist.bam?season=2015&game_type=%27D%27&game_type=%27L%27&game_type%27W%27&game_type=%27F%27&min_hip_count=15
 * **baseball-probable-pitchers** - Retrieve a list of probable pitchers for a given day https://github.com/edwarddistel/baseball-probable-pitchers
 * **mlbprobablepitchers** - Retrieve list of probable pitchers for a given day https://github.com/jaw187/mlbprobablepitchers (not working as of March 2019)
