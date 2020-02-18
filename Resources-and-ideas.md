@@ -70,8 +70,6 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * List of MLB players and their mlb.com ids listed under "MLBCODE": http://www.baseballprospectus.com/sortable/playerids/playerid_list.csv
 * Baseball Stats from Stats Crew https://www.statscrew.com/baseball/
 * TheSportsDB - Free Open Sports Metadata and Artwork API https://www.thesportsdb.com/league/4424
-* Design patterns for UI - http://ui-patterns.com/patterns 
-* Free fonts - https://www.creativebloq.com/graphic-design-tips/best-free-fonts-for-designers-1233380
 
 ### Ticket Pricing
 * **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
@@ -87,6 +85,8 @@ http://losangeles.angels.mlb.com/images/players/525x330/545361.jpg
 * Team Style and Logo Properties - http://mlb.mlb.com/shared/properties/style/cle.json
 * Team Colors - http://teamcolors.arc90.com/ - is a reference of HEX values for the brand colors of major league sporting teams. Includes SVG logos. Source on GitHub: https://github.com/arc90/teamcolors
 * Team Logos as an icon font http://daigofuji.github.io/bbclub-font/
+* Design patterns for UI - http://ui-patterns.com/patterns 
+* Free fonts - https://www.creativebloq.com/graphic-design-tips/best-free-fonts-for-designers-1233380
 
 ### Non sports
 Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building):
