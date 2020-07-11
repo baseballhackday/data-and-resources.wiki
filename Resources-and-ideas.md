@@ -23,6 +23,7 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Baseball Prospectus Hitter Tunnels data http://www.baseballprospectus.com/sortable/hitter_tunnels.php
 * **MLB-StatsAPI** - Python 2/3 API Wrapper for MLB Stats API - retrieve data from newer MLB API, has some built-in functions for common queries, and supports advanced queries for data related to schedules, games, standings, stats, players, teams, etc. https://github.com/toddrob99/MLB-StatsAPI
 * MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
+* **Singlearity Batter vs. Pitcher predictor and game simulator** .    Python and R APIs for predictions based on Neural Networks. https://www.singlearity.com and https://github.com/singlearity-sports/singlearity-python
 * Baseball databank http://www.baseball-databank.org/
 * Retrosheet http://www.retrosheet.org - both a file format for game data, and a source of historical data
 * RetroSheet data in mysql format (downloadable) http://www.baseballheatmaps.com/retrosheet-database-download/
