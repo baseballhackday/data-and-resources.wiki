@@ -13,6 +13,7 @@ That’s it. Feel free to edit for clarity. If you find an old link, try ~~strik
 * **Statcast leaderboards** http://m.mlb.com/lookup/json/named.psc_leader_hit_hr_dist.bam?season=2015&game_type=%27D%27&game_type=%27L%27&game_type%27W%27&game_type=%27F%27&min_hip_count=15
 * **StattleShip Baseball API**: [api.stattleship.com](https://api.stattleship.com/) Explore our [Developer Documentation](http://developers.stattleship.com/) and [Get Your API Token](https://www.stattleship.com/) to see what's possible. SDKs Rails developer? Data science guru? We got your SDK! RubyGem: https://github.com/stattleship/stattleship-ruby R Wrapper: https://github.com/stattleship/stattleship-r 
 * **SportRader API**: SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their RealTime game data API. http://developer.sportradar.com/files/index.html Baseball Hack Day Portal:  [BROKEN LINK] **2014, 2015, 2016, 2017, 2018 and 2019 SPONSOR THANK YOU!**
+* MLB Transaction Data in tabular format: January 2001 - Present. [Github repository here](https://github.com/dmolitor/mlb-transaction-data)
 * ESPN API:1 [DEPRECATED] 2013 Sponsor, Thank you!
 * MLB Media Search Service:
 http://m.mlb.com/ws/search/MediaSearchService?query=most%20popular&start=0&hitsPerPage=18&type=json&sort=desc&sort_type=date
@@ -71,7 +72,6 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * List of MLB players and their mlb.com ids listed under "MLBCODE": http://www.baseballprospectus.com/sortable/playerids/playerid_list.csv
 * Baseball Stats from Stats Crew https://www.statscrew.com/baseball/
 * TheSportsDB - Free Open Sports Metadata and Artwork API https://www.thesportsdb.com/league/4424
-* MLB Transaction Data in tabular format: January 2001 - Present. [Github repository here](https://github.com/dmolitor/mlb-transaction-data)
 
 ### Ticket Pricing
 * **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
