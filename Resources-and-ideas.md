@@ -1,6 +1,6 @@
 ### Submit and share your resources and ideas here! This document is publicly editable. (Hit "Edit" on right top)
 
-# Baseball Hack Day 2020! MARCH 21
+# Baseball Hack Day 2023! MARCH 11
 
 For Baseball Hack Day, we are collecting/crowdsourcing as much “raw material” as possible for participants to get an idea for the project here. Our goal is to collect a large list of publicly accessible APIs and data feeds/sources of anything baseball-related, as well as existing tools/apps for inspiration for many years to come. 
 
@@ -9,6 +9,25 @@ To avoid re-inventing the wheel, we encourage you to just link to other resource
 That’s it. Feel free to edit for clarity. If you find an old link, try ~~strike it through with a comment~~
 
 ### APIs/Data source/Feed
+
+Baseball Savant CSV downloads: https://baseballsavant.mlb.com/statcast_search
+
+* MLBAM StatsAPI (there are a lot more public endpoints for e.g. stats but these are the most useful ones)
+* Schedule: https://statsapi.mlb.com/api/v1/schedule?sportId=1&amp;date=2022-11-05
+* Sports lookup (i.e. MLB, AAA, AA etc.): https://statsapi.mlb.com/api/v1/sports
+* Game Boxscore: https://statsapi.mlb.com/api/v1/game/715722/boxscore
+* Game live data (boxscore, lineups, play-by-play): https://statsapi.mlb.com/api/v1.1/game/715722/feed/live
+* Game play-by-play only: https://statsapi.mlb.com/api/v1/game/715722/playByPlay
+* People (players): https://statsapi.mlb.com/api/v1/people/430832
+* Teams: https://statsapi.mlb.com/api/v1/teams/141
+* Bill Petti's baseball r package is possibly useful (have not used it myself): https://billpetti.github.io/baseballr/
+
+Other useful stuff for building basic projects:
+* Team logos: https://www.mlbstatic.com/team-logos/141.svg
+* Player headshots (MLB): https://securea.mlb.com/mlb/images/players/head_shot/430832.jpg
+* Player headshots (MILB): https://img.mlbstatic.com/mlb-photos/image/upload/w_180,g_auto,c_fill/v1/people/600524/headshot/milb/current
+* Field diagrams: https://prod-gameday.mlbstatic.com/responsive-gameday-assets/1.2.0/images/fields/3.svg
+
 * **Baseball Savant Statcast Search** - https://baseballsavant.mlb.com/statcast_search after searching, click on the save icon (floppy disk) to download csv
 * **Statcast leaderboards** http://m.mlb.com/lookup/json/named.psc_leader_hit_hr_dist.bam?season=2015&game_type=%27D%27&game_type=%27L%27&game_type%27W%27&game_type=%27F%27&min_hip_count=15
 * **StattleShip Baseball API**: [api.stattleship.com](https://api.stattleship.com/) Explore our [Developer Documentation](http://developers.stattleship.com/) and [Get Your API Token](https://www.stattleship.com/) to see what's possible. SDKs Rails developer? Data science guru? We got your SDK! RubyGem: https://github.com/stattleship/stattleship-ruby R Wrapper: https://github.com/stattleship/stattleship-r 
