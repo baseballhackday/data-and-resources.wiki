@@ -12,7 +12,7 @@ That’s it. Feel free to edit for clarity. If you find an old link, try ~~strik
 
 Baseball Savant CSV downloads: https://baseballsavant.mlb.com/statcast_search
 
-* MLBAM StatsAPI (there are a lot more public endpoints for e.g. stats but these are the most useful ones)
+**MLBAM StatsAPI** (there are a lot more public endpoints for e.g. stats but these are the most useful ones)
 * Schedule: https://statsapi.mlb.com/api/v1/schedule?sportId=1&amp;date=2022-11-05
 * Sports lookup (i.e. MLB, AAA, AA etc.): https://statsapi.mlb.com/api/v1/sports
 * Game Boxscore: https://statsapi.mlb.com/api/v1/game/715722/boxscore
@@ -21,12 +21,6 @@ Baseball Savant CSV downloads: https://baseballsavant.mlb.com/statcast_search
 * People (players): https://statsapi.mlb.com/api/v1/people/430832
 * Teams: https://statsapi.mlb.com/api/v1/teams/141
 * Bill Petti's baseball r package is possibly useful (have not used it myself): https://billpetti.github.io/baseballr/
-
-Other useful stuff for building basic projects:
-* Team logos: https://www.mlbstatic.com/team-logos/141.svg
-* Player headshots (MLB): https://securea.mlb.com/mlb/images/players/head_shot/430832.jpg
-* Player headshots (MILB): https://img.mlbstatic.com/mlb-photos/image/upload/w_180,g_auto,c_fill/v1/people/600524/headshot/milb/current
-* Field diagrams: https://prod-gameday.mlbstatic.com/responsive-gameday-assets/1.2.0/images/fields/3.svg
 
 * **Baseball Savant Statcast Search** - https://baseballsavant.mlb.com/statcast_search after searching, click on the save icon (floppy disk) to download csv
 * **Statcast leaderboards** http://m.mlb.com/lookup/json/named.psc_leader_hit_hr_dist.bam?season=2015&game_type=%27D%27&game_type=%27L%27&game_type%27W%27&game_type=%27F%27&min_hip_count=15
@@ -99,8 +93,13 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Ticketcity http://www.programmableweb.com/api/ticketcity
 
 ### Design
-* Player Head Shots:
-http://gdx.mlb.com/images/gameday/mugshots/mlb/545361@4x.jpg
+
+Other useful stuff for building basic projects:
+* Team logos: https://www.mlbstatic.com/team-logos/141.svg
+* Player headshots (MLB): https://securea.mlb.com/mlb/images/players/head_shot/430832.jpg
+* Player headshots (MILB): https://img.mlbstatic.com/mlb-photos/image/upload/w_180,g_auto,c_fill/v1/people/600524/headshot/milb/current
+* Field diagrams: https://prod-gameday.mlbstatic.com/responsive-gameday-assets/1.2.0/images/fields/3.svg
+* Player Head Shots: http://gdx.mlb.com/images/gameday/mugshots/mlb/545361@4x.jpg
 * Player Action Shots:
 http://losangeles.angels.mlb.com/images/players/525x330/545361.jpg 
 * Team Style and Logo Properties - http://mlb.mlb.com/shared/properties/style/cle.json
