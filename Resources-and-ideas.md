@@ -20,36 +20,38 @@ Baseball Savant CSV downloads: https://baseballsavant.mlb.com/statcast_search
 * Game play-by-play only: https://statsapi.mlb.com/api/v1/game/715722/playByPlay
 * People (players): https://statsapi.mlb.com/api/v1/people/430832
 * Teams: https://statsapi.mlb.com/api/v1/teams/141
-* Bill Petti's baseball r package is possibly useful (have not used it myself): https://billpetti.github.io/baseballr/
-
-* **Baseball Savant Statcast Search** - https://baseballsavant.mlb.com/statcast_search after searching, click on the save icon (floppy disk) to download csv
-* **Statcast leaderboards** http://m.mlb.com/lookup/json/named.psc_leader_hit_hr_dist.bam?season=2015&game_type=%27D%27&game_type=%27L%27&game_type%27W%27&game_type=%27F%27&min_hip_count=15
-* **StattleShip Baseball API**: [api.stattleship.com](https://api.stattleship.com/) Explore our [Developer Documentation](http://developers.stattleship.com/) and [Get Your API Token](https://www.stattleship.com/) to see what's possible. SDKs Rails developer? Data science guru? We got your SDK! RubyGem: https://github.com/stattleship/stattleship-ruby R Wrapper: https://github.com/stattleship/stattleship-r 
-* **SportRader API**: SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their RealTime game data API. http://developer.sportradar.com/files/index.html Baseball Hack Day Portal:  [BROKEN LINK] **2014, 2015, 2016, 2017, 2018 and 2019 SPONSOR THANK YOU!**
-* MLB Transaction Data in tabular format: January 2001 - Present. [Github repository here](https://github.com/dmolitor/mlb-transaction-data)
-* ESPN API:1 [DEPRECATED] 2013 Sponsor, Thank you!
 * MLB Media Search Service:
 http://m.mlb.com/ws/search/MediaSearchService?query=most%20popular&start=0&hitsPerPage=18&type=json&sort=desc&sort_type=date
 * MLB Properties:
 http://mlb.com/properties/mlb_properties.xml
 http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27Y%27&all_star_sw=%27N%27
 * MLB Master Scoreboard: http://mlb.mlb.com/gdcross/components/game/mlb/year_2015/month_03/day_28/master_scoreboard.json
+
+
+** Other useful APIs **
+* **Baseball Savant Statcast Search** - https://baseballsavant.mlb.com/statcast_search after searching, click on the save icon (floppy disk) to download csv
+* Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
+* Bill Petti's baseball r package is possibly useful (have not used it myself): https://billpetti.github.io/baseballr/
+* **Statcast leaderboards** http://m.mlb.com/lookup/json/named.psc_leader_hit_hr_dist.bam?season=2015&game_type=%27D%27&game_type=%27L%27&game_type%27W%27&game_type=%27F%27&min_hip_count=15
+* **StattleShip Baseball API**: [api.stattleship.com](https://api.stattleship.com/) Explore our [Developer Documentation](http://developers.stattleship.com/) and [Get Your API Token](https://www.stattleship.com/) to see what's possible. SDKs Rails developer? Data science guru? We got your SDK! RubyGem: https://github.com/stattleship/stattleship-ruby R Wrapper: https://github.com/stattleship/stattleship-r 
+* **SportRader API**: SportRadar, formerly known as Sports Data LLC, will provide participants of Boston Baseball Hack Day with expanded access to their RealTime game data API. https://developer.sportradar.com/docs/read/Home#getting-started Baseball Hack Day Portal:  [BROKEN LINK] **2014, 2015, 2016, 2017, 2018 and 2019 SPONSOR THANK YOU!**
+* MLB Transaction Data in tabular format: January 2001 - 2021. [Github repository here](https://github.com/dmolitor/mlb-transaction-data)
+* ESPN API:1 [DEPRECATED] 2013 Sponsor, Thank you!
 * Baseball Prospectus Hitter Tunnels data http://www.baseballprospectus.com/sortable/hitter_tunnels.php
 * **MLB-StatsAPI** - Python 2/3 API Wrapper for MLB Stats API - retrieve data from newer MLB API, has some built-in functions for common queries, and supports advanced queries for data related to schedules, games, standings, stats, players, teams, etc. https://github.com/toddrob99/MLB-StatsAPI
-* MLB PITCHf/x Data http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm
+* MLB PITCHf/x Data ~~http://webusers.npl.illinois.edu/~a-nathan/pob/tracking.htm~~ Broken
 * **Singlearity Batter vs. Pitcher predictor and game simulator** .    Python and R APIs for predictions based on Neural Networks. https://www.singlearity.com and https://github.com/singlearity-sports/singlearity-python
 * Baseball databank http://www.baseball-databank.org/
 * Retrosheet http://www.retrosheet.org - both a file format for game data, and a source of historical data
-* RetroSheet data in mysql format (downloadable) http://www.baseballheatmaps.com/retrosheet-database-download/
+* RetroSheet data in mysql format (downloadable) ~~http://www.baseballheatmaps.com/retrosheet-database-download/~~ Seems broken
 * Retrosheet Pitch Sequence Parser (for decomposing sequences into ball-strike count states) - https://github.com/mattdennewitz/retrosheet-pitch-sequencesss
 * **baseball-probable-pitchers** - Retrieve a list of probable pitchers for a given day https://github.com/edwarddistel/baseball-probable-pitchers
-* **mlbweather** - Retrieve current hourly forcast for all active mlb venues https://github.com/jaw187/mlbweather
+* **mlbweather** - Retrieve current hourly forecast for all active mlb venues https://github.com/jaw187/mlbweather
 * **mlbplays** - Retrieve all of the MLB Gameday plays for a given day https://github.com/jaw187/mlbplays
 * **mlbgames** - Retrieve MLB games for a given day https://github.com/jaw187/mlbgames
 * **mlbboxscores** - Retrieve MLB Boxscores for a given day https://github.com/jaw187/mlbboxscores
 * **mlbplayers** - Retrieve MLB Gameday Player Data for a given day https://github.com/jaw187/mlbplayers
 * **yahoo-fantasy-baseball-reader** - Retrieve your fantasy team data via the Yahoo Fantasy Baseball API https://github.com/edwarddistel/yahoo-fantasy-baseball-reader
-* Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
 * Wells Oliver http://baseball.wellsoliver.com/
 * Spatially Processesed (GIS Data) 2D and 3D MLB PITCHf/x data: https://arcg.is/11LLee
 * ArcGIS for Developers: SDK downloads and Documentation https://developers.arcgis.com/
@@ -62,7 +64,7 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * Ruby Gameday API https://github.com/timothyf/gameday_api
 * Python Gameday API https://github.com/zachpanz88/mlbgame
 * Node MLB API https://github.com/erwstout/node-mlb-api
-* From creator of http://www.fisherbaseball.com, stats visualizations and pitchfx data & https://github.com/timothyf/gameday_api "If using the Gameday API for your event, I would be happy to provide support." Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
+* From the creator of http://www.fisherbaseball.com, stats visualizations and pitchfx data & https://github.com/timothyf/gameday_api "If using the Gameday API for your event, I would be happy to provide support." Tim timothyf@gmail.com Twitter: @tfisher @pitchfx
 * Yahoo Fantasy Sports API - http://developer.yahoo.com/fantasysports/guide/
 * David Keeney put the Baseball Databank into an online database, where you (anonymously even) can query the database with SQL. Look at: http://baseball.rdbhost.com
 * Excellent source of updated baseball data http://www.baseballheatmaps.com/
@@ -85,12 +87,20 @@ http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27
 * List of MLB players and their mlb.com ids listed under "MLBCODE": http://www.baseballprospectus.com/sortable/playerids/playerid_list.csv
 * Baseball Stats from Stats Crew https://www.statscrew.com/baseball/
 * TheSportsDB - Free Open Sports Metadata and Artwork API https://www.thesportsdb.com/league/4424
+* Ballpark Data https://www.ballparksofbaseball.com/comparisons/current-ballparks/
+* Cost of a Beer and a Hot Dog at Every MLB Ballpark https://blog.cheapism.com/mlb-hot-dog-beer-prices/
+* Average per game regular season attendance in Major League Baseball from 2009 to 2022 (Need to create an account) https://www.statista.com/statistics/235634/average-attendance-per-game-in-the-mlb--regular-season/
+* 2022 Ballpark Food Prices (USD) from ESPN: https://www.espn.com/mlb/story/_/id/34266746/how-inflation-affecting-your-wallet-ballpark-concessions-stand-season
+* MLB payroll data https://www.spotrac.com/mlb/payroll/
+
 
 ### Ticket Pricing
 * **Seat Geek** has great API for venues, schedules: http://seatgeek.com/build  see events http://platform.seatgeek.com/#events (Get red sox games: http://api.seatgeek.com/2/events?performers.slug=boston-red-sox ) and venues http://platform.seatgeek.com/#venues access Fenway info like http://api.seatgeek.com/2/venues/21 It is completely open without any restriction. Very easy to use. **2014 and 2015  SPONSOR THANK YOU!**
+* SeatGeek cost of Major League Baseball Tickets API: https://seatgeek.com/build
 * Stubhub https://developer.stubhub.com/store/
 * Ticketmaster (need access to their private api) http://stackoverflow.com/questions/15835558/ticketmaster-api-buy-tickets-within-website
 * Ticketcity http://www.programmableweb.com/api/ticketcity
+
 
 ### Design
 
@@ -104,11 +114,11 @@ Other useful stuff for building basic projects:
 http://losangeles.angels.mlb.com/images/players/525x330/545361.jpg 
 * Team Style and Logo Properties - http://mlb.mlb.com/shared/properties/style/cle.json
 * Team Colors - http://teamcolors.arc90.com/ - is a reference of HEX values for the brand colors of major league sporting teams. Includes SVG logos. Source on GitHub: https://github.com/arc90/teamcolors
-* Team Logos as an icon font http://daigofuji.github.io/bbclub-font/
+* Team Logos as an icon font (Outdated) http://daigofuji.github.io/bbclub-font/
 * Design patterns for UI - http://ui-patterns.com/patterns 
 * Free fonts - https://www.creativebloq.com/graphic-design-tips/best-free-fonts-for-designers-1233380
 
-### Non sports
+### Non-sports
 Other public data resources that you might want to consider for mash-ups/correlation (hint: sign-up for any API keys now so you're ready to start building):
 * Intuit's (2019 sponsor) Open Source projects can be found here:
 * https://opensource.intuit.com/
@@ -117,7 +127,7 @@ Other public data resources that you might want to consider for mash-ups/correla
 * https://developer.intuit.com/app/developer/homepage
 * https://developer.intuit.com/app/developer/qbo/docs/develop
 * Weather - http://www.wunderground.com/weather/api/, https://developer.forecast.io/, https://openweathermap.org/api, https://www.ncdc.noaa.gov/cdo-web/webservices/v2
-* US Census data - http://www.census.gov/developers/ https://censusreporter.org/ 
+* US Census data - http://www.census.gov/developers/ https://data.census.gov/advanced https://censusreporter.org/ 
 * US public health - http://www.healthdata.gov/
 * NYC - https://data.cityofnewyork.us/
 * Music data - https://developer.spotify.com/web-api/ or http://www.last.fm/api
@@ -128,7 +138,7 @@ Other public data resources that you might want to consider for mash-ups/correla
 * Open Tok: http://www.tokbox.com/opentok/api/documentation/gettingstarted
 * Boston https://data.cityofboston.gov/
 * parking data free api http://www.parkwhiz.com/developers/
-* Bitcoin APIs: https://bitcoinaverage.com/api.htm https://www.kraken.com/help/api https://www.bitstamp.net/api/ https://coinbase.com/docs/api/overview https://www.bitfinex.com/pages/api
+* Bitcoin APIs: https://bitcoinaverage.com/api.htm https://www.kraken.com/help/api https://www.bitstamp.net/api/ https://coinbase.com/docs/api/overview https://www.bitfinex.com/pages/api https://coinmarketcap.com/currencies/bitcoin/historical-data/
 
 
 ### Resources/How-to’s/Inspirations/Existing tools for ideas, etc..
