@@ -13,7 +13,7 @@ That’s it. Feel free to edit for clarity. If you find an old link, try ~~strik
 Baseball Savant CSV downloads: https://baseballsavant.mlb.com/statcast_search
 
 **MLBAM StatsAPI** (there are a lot more public endpoints for e.g. stats but these are the most useful ones)
-* Schedule: https://statsapi.mlb.com/api/v1/schedule?sportId=1&amp;date=2022-11-05
+* Schedule: https://statsapi.mlb.com/api/v1/schedule?sportId=1&amp;date=2023-03-11
 * Sports lookup (i.e. MLB, AAA, AA etc.): https://statsapi.mlb.com/api/v1/sports
 * Game Boxscore: https://statsapi.mlb.com/api/v1/game/715722/boxscore
 * Game live data (boxscore, lineups, play-by-play): https://statsapi.mlb.com/api/v1.1/game/715722/feed/live
@@ -25,10 +25,10 @@ http://m.mlb.com/ws/search/MediaSearchService?query=most%20popular&start=0&hitsP
 * MLB Properties:
 http://mlb.com/properties/mlb_properties.xml
 http://mlb.com/lookup/json/named.team_all.bam?sport_code=%27mlb%27&active_sw=%27Y%27&all_star_sw=%27N%27
-* MLB Master Scoreboard: http://mlb.mlb.com/gdcross/components/game/mlb/year_2015/month_03/day_28/master_scoreboard.json
+* MLB Master Scoreboard: ~http://mlb.mlb.com/gdcross/components/game/mlb/year_2023/month_03/day_11/master_scoreboard.json~
 
 
-** Other useful APIs **
+**Other useful APIs**
 * **Baseball Savant Statcast Search** - https://baseballsavant.mlb.com/statcast_search after searching, click on the save icon (floppy disk) to download csv
 * Baseball-Reference.com http://www.baseball-reference.com/about/sources.shtml
 * Bill Petti's baseball r package is possibly useful (have not used it myself): https://billpetti.github.io/baseballr/
